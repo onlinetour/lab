@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour appversion="6.1.10" start="node2" apprev="18007">
+  <panorama id="node2">
+    <input width="1999" levelingroll="0" leveltilesize="510" overlap="1" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" height="1999" levelbiashidpi="1.000" levelbias="0.400">
+      <level width="1999" preload="0" height="1999" predecode="0"/>
+      <level width="999" preload="0" height="999" predecode="0"/>
+      <level width="499" preload="1" height="499" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start pan="0" tilt="0" fov="70" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" tilt="-90" fov="50"/>
+      <max fovfisheye="360" pan="360" tilt="90" fov="120" scaletofit="1" fovstereographic="270"/>
+    </view>
+    <userdata tags="готово" longitude="" description="" comment="" title="Вход" datetime="" customnodeid="" author="" copyright="" latitude="" source="" info="" heading="0" nodeid="node2"/>
+    <hotspots width="180" wordwrap="1" height="20">
+      <label textalpha="1" backgroundalpha="1" borderradius="1" width="180" textcolor="0x000000" bordercolor="0x000000" borderalpha="1" wordwrap="1" background="1" enabled="1" height="20" border="1" backgroundcolor="0xffffff"/>
+      <polystyle backgroundalpha="0.25098" bordercolor="0x0000ff" borderalpha="1" mode="0" handcursor="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node3}" pan="-19.95" tilt="0" skinid="ht_node" description="" title="Вытяжной шкаф и дистиллятор" target="$fwd" id="Point01"/>
+      <hotspot url="{node4}" pan="-289.46" tilt="0" skinid="ht_node" description="" title="Микроскоп и Флуориметр. Доска" target="$fwd" id="Point02"/>
+      <hotspot url="" pan="-337.73" tilt="0" skinid="ht_info" description="Лаборатория Центра экотоксикологии и экологической безопасности, здесь проходят как учебные занятия, так и научная работа студентов и сотрудников" title="Информация" target="" id="Point03"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" type="crossdissolve" zoomafterinfov="90" blendcolor="0x000000" zoomafteroutfov="20" zoomfov="20" enabled="1" zoomin="0" zoomspeed="2" softedge="0" zoomoutpause="1" blendtime="1"/>
+    <animation animsequence="Animation01" useinautorotation="0" syncanimationwithvideo="0"/>
+    <control hideabout="0" lockedkeyboardzoom="0" invertwheel="0" rubberband="0" sensitivity="8" dblclickfullscreen="0" invertcontrol="1" lockedmouse="0" lockedwheel="0" speedwheel="1" lockedkeyboard="0" contextprojections="0" simulatemass="1" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node3">
+    <input width="1999" levelingroll="0" leveltilesize="510" overlap="1" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" height="1999" levelbiashidpi="1.000" levelbias="0.400">
+      <level width="1999" preload="0" height="1999" predecode="0"/>
+      <level width="999" preload="0" height="999" predecode="0"/>
+      <level width="499" preload="1" height="499" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start pan="0" tilt="0" fov="70" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovfisheye="360" pan="360" tilt="90" fov="120" scaletofit="1" fovstereographic="270"/>
+    </view>
+    <userdata tags="готово" longitude="" description="" comment="" title="Вытяжной шкаф и дистиллятор" datetime="24.02.2026 6:48" customnodeid="" author="" copyright="" latitude="" source="" info="" heading="0" nodeid="node3"/>
+    <hotspots width="180" wordwrap="1" height="20">
+      <label textalpha="1" backgroundalpha="1" borderradius="1" width="180" textcolor="0x000000" bordercolor="0x000000" borderalpha="1" wordwrap="1" background="1" enabled="1" height="20" border="1" backgroundcolor="0xffffff"/>
+      <polystyle backgroundalpha="0.25098" bordercolor="0x0000ff" borderalpha="1" mode="0" handcursor="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node2}" pan="-53.56" tilt="0" skinid="ht_node" description="" title="Вход" target="$bwd" id="Point01"/>
+      <hotspot url="{node1}" pan="-187.94" tilt="0" skinid="ht_node" description="" title="Климатостаты" target="$fwd" id="Point02"/>
+      <hotspot url="" pan="-13.92" tilt="0" skinid="ht_info" description="Вытяжной шкаф: нужен при работе с летучими и опасными веществами. Дистиллятор: самый наверное важный инструмент лаборатории. Подготовка к разным экспериментам в виде подготовки чистой посуды, приготовления всех растворов, происходит с участием дистиллированной воды, именно этот аппарат снабжает всех этой водой." title="Вытяжной шкаф и дистиллятор" target="" id="Point03"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" type="crossdissolve" zoomafterinfov="90" blendcolor="0x000000" zoomafteroutfov="20" zoomfov="20" enabled="1" zoomin="0" zoomspeed="2" softedge="0" zoomoutpause="1" blendtime="1"/>
+    <animation animsequence="Animation01" useinautorotation="0" syncanimationwithvideo="0"/>
+    <control hideabout="0" lockedkeyboardzoom="0" invertwheel="0" rubberband="0" sensitivity="8" dblclickfullscreen="0" invertcontrol="1" lockedmouse="0" lockedwheel="0" speedwheel="1" lockedkeyboard="0" contextprojections="0" simulatemass="1" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node1">
+    <input width="1999" levelingroll="0" leveltilesize="510" overlap="1" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" height="1999" levelbiashidpi="1.000" levelbias="0.400">
+      <level width="1999" preload="0" height="1999" predecode="0"/>
+      <level width="999" preload="0" height="999" predecode="0"/>
+      <level width="499" preload="1" height="499" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start pan="0" tilt="0" fov="70" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovfisheye="360" pan="360" tilt="90" fov="120" scaletofit="1" fovstereographic="270"/>
+    </view>
+    <userdata tags="готово" longitude="" description="" comment="" title="Климатостаты" datetime="24.02.2026 7:00" customnodeid="" author="" copyright="" latitude="" source="" info="" heading="0" nodeid="node1"/>
+    <hotspots width="180" wordwrap="1" height="20">
+      <label textalpha="1" backgroundalpha="1" borderradius="1" width="180" textcolor="0x000000" bordercolor="0x000000" borderalpha="1" wordwrap="1" background="1" enabled="1" height="20" border="1" backgroundcolor="0xffffff"/>
+      <polystyle backgroundalpha="0.25098" bordercolor="0x0000ff" borderalpha="1" mode="0" handcursor="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node3}" pan="-266.15" tilt="-9.62" skinid="ht_node" description="" title="Вытяжной шкаф и дистиллятор" target="$bwd" id="Point01"/>
+      <hotspot url="{node6}" pan="-93.28" tilt="0" skinid="ht_node" description="" title="Комплект оборудования для биотестирования" target="$fwd" id="Point02"/>
+      <hotspot url="" pan="-185.13" tilt="0" skinid="ht_info" description="Внутри этих больших «шкафов» создаются необходимые условия для разных культур организмов, температура и свет полностью настраиваемые. Но разные организмы требуют разные условия, поэтому как правило целый климатостат используется для одного вида, например, здесь вы видите пресноводных рачков дафний (климатостат 1 открытый) и солоноводных рачков артемий, но они слишком мелкие (климатостат 2). Рядом с ними есть культуры водорослей." title="Климатостаты" target="" id="Point03"/>
+      <hotspot url="" pan="-5" tilt="0" skinid="ht_info" description="Три прибора составляют комплекс, на котором проверяют токсичность воды с помощью термофильного штамма микроводоросли хлорелла: культиватор для наращивания культуры (КВ-08), культиватор для проведения экспозиции тест-организмов (КВМ-08), измеритель плотности суспензии ИПС-03 позволяет быстро оценить, сколько выросло водорослей в эксперименте." title="Комплект оборудования для биотестирования" target="" id="Point04"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" type="crossdissolve" zoomafterinfov="90" blendcolor="0x000000" zoomafteroutfov="20" zoomfov="20" enabled="1" zoomin="0" zoomspeed="2" softedge="0" zoomoutpause="1" blendtime="1"/>
+    <animation animsequence="Animation01" useinautorotation="0" syncanimationwithvideo="0"/>
+    <control hideabout="0" lockedkeyboardzoom="0" invertwheel="0" rubberband="0" sensitivity="8" dblclickfullscreen="0" invertcontrol="1" lockedmouse="0" lockedwheel="0" speedwheel="1" lockedkeyboard="0" contextprojections="0" simulatemass="1" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node6">
+    <input width="1999" levelingroll="0" leveltilesize="510" overlap="1" leveltileurl="tiles/node6/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" height="1999" levelbiashidpi="1.000" levelbias="0.400">
+      <level width="1999" preload="0" height="1999" predecode="0"/>
+      <level width="999" preload="0" height="999" predecode="0"/>
+      <level width="499" preload="1" height="499" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start pan="0" tilt="0" fov="70" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovfisheye="360" pan="360" tilt="90" fov="120" scaletofit="1" fovstereographic="270"/>
+    </view>
+    <userdata tags="6" longitude="" description="" comment="" title="Комплект оборудования для биотестирования" datetime="24.02.2026 7:09" customnodeid="" author="" copyright="" latitude="" source="" info="" heading="0" nodeid="node6"/>
+    <hotspots width="180" wordwrap="1" height="20">
+      <label textalpha="1" backgroundalpha="1" borderradius="1" width="180" textcolor="0x000000" bordercolor="0x000000" borderalpha="1" wordwrap="1" background="1" enabled="1" height="20" border="1" backgroundcolor="0xffffff"/>
+      <polystyle backgroundalpha="0.25098" bordercolor="0x0000ff" borderalpha="1" mode="0" handcursor="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node1}" pan="-172.45" tilt="0" skinid="ht_node" description="" title="Климатостаты" target="$bwd" id="Point01"/>
+      <hotspot url="{node5}" pan="-272.04" tilt="0" skinid="ht_node" description="" title="Центрифуга, шкаф с реактивами и холодильник" target="$fwd" id="Point02"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" type="crossdissolve" zoomafterinfov="90" blendcolor="0x000000" zoomafteroutfov="20" zoomfov="20" enabled="1" zoomin="0" zoomspeed="2" softedge="0" zoomoutpause="1" blendtime="1"/>
+    <animation animsequence="Animation01" useinautorotation="0" syncanimationwithvideo="0"/>
+    <control hideabout="0" lockedkeyboardzoom="0" invertwheel="0" rubberband="0" sensitivity="8" dblclickfullscreen="0" invertcontrol="1" lockedmouse="0" lockedwheel="0" speedwheel="1" lockedkeyboard="0" contextprojections="0" simulatemass="1" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node5">
+    <input width="1999" levelingroll="0" leveltilesize="510" overlap="1" leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" height="1999" levelbiashidpi="1.000" levelbias="0.400">
+      <level width="1999" preload="0" height="1999" predecode="0"/>
+      <level width="999" preload="0" height="999" predecode="0"/>
+      <level width="499" preload="1" height="499" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start pan="0" tilt="0" fov="70" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovfisheye="360" pan="360" tilt="90" fov="120" scaletofit="1" fovstereographic="270"/>
+    </view>
+    <userdata tags="5" longitude="" description="" comment="" title="Центрифуга, шкаф холодильник с реактивами" datetime="24.02.2026 7:18" customnodeid="" author="" copyright="" latitude="" source="" info="" heading="0" nodeid="node5"/>
+    <hotspots width="180" wordwrap="1" height="20">
+      <label textalpha="1" backgroundalpha="1" borderradius="1" width="180" textcolor="0x000000" bordercolor="0x000000" borderalpha="1" wordwrap="1" background="1" enabled="1" height="20" border="1" backgroundcolor="0xffffff"/>
+      <polystyle backgroundalpha="0.25098" bordercolor="0x0000ff" borderalpha="1" mode="0" handcursor="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node6}" pan="-132.69" tilt="0" skinid="ht_node" description="" title="Комплект оборудования для биотестирования" target="$bwd" id="Point01"/>
+      <hotspot url="{node4}" pan="-234.85" tilt="0" skinid="ht_node" description="" title="Микроскоп и Флуориметр. Доска" target="$fwd" id="Point02"/>
+      <hotspot url="" pan="-348.32" tilt="0" skinid="ht_info" description="Центрифуга также важный прибор для лаборатории, позволяет разделять вещества. &#xa;В нашей лаборатории много работы с разными химическими веществами. Что-то используется для приготовления различных жидких сред, что-то исследуется и т. д. Холодильник нужен для временного хранения как готовых, так и концентрированных сред и жидкостей, а также может использоваться для хранения образцов для анализа." title="Центрифуга, шкаф с реактивами и холодильник с реактивами (растворами)" target="" id="Point03"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" type="crossdissolve" zoomafterinfov="90" blendcolor="0x000000" zoomafteroutfov="20" zoomfov="20" enabled="1" zoomin="0" zoomspeed="2" softedge="0" zoomoutpause="1" blendtime="1"/>
+    <animation animsequence="Animation01" useinautorotation="0" syncanimationwithvideo="0"/>
+    <control hideabout="0" lockedkeyboardzoom="0" invertwheel="0" rubberband="0" sensitivity="8" dblclickfullscreen="0" invertcontrol="1" lockedmouse="0" lockedwheel="0" speedwheel="1" lockedkeyboard="0" contextprojections="0" simulatemass="1" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node4">
+    <input width="1999" levelingroll="0" leveltilesize="510" overlap="1" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" height="1999" levelbiashidpi="1.000" levelbias="0.400">
+      <level width="1999" preload="0" height="1999" predecode="0"/>
+      <level width="999" preload="0" height="999" predecode="0"/>
+      <level width="499" preload="1" height="499" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start pan="0" tilt="0" fov="70" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovfisheye="360" pan="360" tilt="90" fov="120" scaletofit="1" fovstereographic="270"/>
+    </view>
+    <userdata tags="4" longitude="" description="" comment="" title="Микроскоп и Флуориметр. Доска" datetime="24.02.2026 7:37" customnodeid="" author="" copyright="" latitude="" source="" info="" heading="0" nodeid="node4"/>
+    <hotspots width="180" wordwrap="1" height="20">
+      <label textalpha="1" backgroundalpha="1" borderradius="1" width="180" textcolor="0x000000" bordercolor="0x000000" borderalpha="1" wordwrap="1" background="1" enabled="1" height="20" border="1" backgroundcolor="0xffffff"/>
+      <polystyle backgroundalpha="0.25098" bordercolor="0x0000ff" borderalpha="1" mode="0" handcursor="1" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node5}" pan="-100" tilt="0" skinid="ht_node" description="" title="Центрифуга, шкаф с реактивами и холодильник с реактивами (растворами)" target="$bwd" id="Point01"/>
+      <hotspot url="{node2}" pan="-280" tilt="0" skinid="ht_node" description="" title="Вход" target="$fwd" id="Point02"/>
+      <hotspot url="" pan="-9.92" tilt="2.81" skinid="ht_info" description="В нашей лаборатории можно воспользоваться микроскопом, который позволяет взглянуть на очень мелкие организмы, например, водоросли, чтобы оценить состояние культуры в целом. &#xa;Флуориметр – это прибор, который видит, как могут светиться растения и может сказать, как себя чувствуют растения. Доска – обыкновенная доска, на которой можно проводить расчёты по планированию любых экспериментов." title="Микроскоп и Флуориметр. Доска." target="" id="Point03"/>
+    </hotspots>
+    <media/>
+    <transition zoomout="0" type="crossdissolve" zoomafterinfov="90" blendcolor="0x000000" zoomafteroutfov="20" zoomfov="20" enabled="1" zoomin="0" zoomspeed="2" softedge="0" zoomoutpause="1" blendtime="1"/>
+    <animation animsequence="Animation01" useinautorotation="0" syncanimationwithvideo="0"/>
+    <control hideabout="0" lockedkeyboardzoom="0" invertwheel="0" rubberband="0" sensitivity="8" dblclickfullscreen="0" invertcontrol="1" lockedmouse="0" lockedwheel="0" speedwheel="1" lockedkeyboard="0" contextprojections="0" simulatemass="1" contextfullscreen="1"/>
+  </panorama>
+  <masternode>
+    <userdata tags="" longitude="" description="" comment="" title="Виртуальный тур" datetime="" customnodeid="" author="" copyright="" latitude="" source="" info="" heading="0" nodeid="master"/>
+  </masternode>
+</tour>
